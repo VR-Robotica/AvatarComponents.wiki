@@ -1,6 +1,6 @@
 # Welcome to the AvatarComponents wiki!
 ## Manager_Avatar - Coming Soon
-- This will be the entry point for these scripts and will manage inter-script dependencies.
+- This will be the entry point for these scripts and will manage inter-script dependencies beyond the EyeGaze System.
 
 ## Manager_EyeGaze
 This is currently the entry point / main script. 
